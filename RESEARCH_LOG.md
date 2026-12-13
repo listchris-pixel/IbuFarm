@@ -1,0 +1,13 @@
+# IbuFarm research log
+
+Append dated entries. Preserve prior conclusions when revised; cross-link source IDs in REFERENCES.md. Suggested entry format: question; provenance; observations and evidence labels; calculations; uncertainties; decision; next questions.
+
+## 2026-12-13 — Foundation (entry 001)
+**Human-stated motivation:** Discovery for its own sake; learning biology and chemistry through the research process; working name IbuFarm.
+**AI-proposed scope:** Begin with a light-powered, CO2-carbon-source hypothetical organism, conceptual feasibility and computational learning only. No host or pathway selected. Scope is provisional pending review.
+**ESTABLISHED:** Ibuprofen has molecular formula C13H18O2 (R001). Photosynthesis couples light-driven production of ATP and NADPH with carbon fixation (R002–R004).
+**INFERENCE (carbon accounting only):** If all 13 carbon atoms originate from CO2, 13 mol CO2 supply carbon per mol ibuprofen. Using approximate molar masses 44.01 and 206.28 g/mol, the carbon-incorporation ratio is 13 × 44.01 / 206.28 = 2.77 g CO2 per g ibuprofen. This excludes growth, respiration, losses, energy and downstream operations. Not net carbon removal, an achievable yield or evidence of a biosynthetic route.
+**HYPOTHESIS:** A biological system could in principle produce and release this molecule from fixed carbon. No mechanism or working organism is established by this project.
+**UNKNOWN:** Whether relevant demonstrations already exist, biochemical feasibility, resource costs, viability, export, product stability and environmental burden. A full literature search has not yet been conducted.
+**Decision (AI-proposed):** Begin with foundational chemistry and photosynthesis; preserve a public research-only GitHub record. Do not prematurely commit to a chassis, model or software stack.
+**Next:** Stage 1 molecule study, glossary, carbon accounting verification and reading notes.
