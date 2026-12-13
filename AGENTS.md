@@ -23,3 +23,6 @@ Computational and educational work only. No environmental release, home cultivat
 6. Report what actually changed and what remains uncertain.
 
 Use GitHub as canonical history. Do not publish private chat transcripts or personal information. Start with Markdown; add software and infrastructure only when they serve a scientific question.
+
+## Three-track closeout (v0.2)
+For substantive sessions assign a stable IF-NNN identifier. Update the education record when concepts or understanding change, the science claim ledger and relevant source/method records when evidence changes, and the collaboration log for significant AI contributions, corrections and decisions. Link rather than duplicate results. Distinguish self-report, direct observation, AI inference, and not assessed. Never claim a learner understands something simply because AI explained it. Offer optional teach-back or transfer questions, not compulsory homework. Record model/provider/version when known, purpose, material outputs and human verification; mark unavailable details unknown. Private transcripts and personal details stay private. Follow science/README.md and science/REVIEW.md for expert-facing work; no independent review has occurred until documented.
