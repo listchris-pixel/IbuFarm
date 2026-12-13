@@ -1,7 +1,7 @@
 # IbuFarm
 
 **Curiosity-driven computational biology research**  
-Founded 2026-12-13 | Version 0.1 | Working name
+Founded 2026-12-13 | Version 0.2 | Working name
 
 ## Founding question
 Could a living organism use CO2 as its sole carbon source and sunlight as its primary energy source to biosynthesize ibuprofen and release it into a contained collection medium?
@@ -27,3 +27,10 @@ Discovery for discovery's sake. Learning biology, chemistry and scientific reaso
 Stage 0: project foundation. No organism has been designed, engineered, simulated or validated. Next: understand the target molecule, photosynthesis and carbon accounting; then review relevant published precedents and limitations.
 
 GitHub is the versioned source of truth. The ChatGPT IbuFarm project is the discussion and learning workspace. Keep research notes synchronized through explicit commits. This public repository should contain research material only, not private chat history or personal information.
+
+## Three parallel research tracks (v0.2)
+- [Education](education/README.md): learning, concept map, optional understanding checks and reflections.
+- [AI inquiry framework](methodology/FRAMEWORK.md) and [collaboration log](methodology/COLLABORATION_LOG.md): a transferable method and an auditable record of human/AI contributions.
+- [Science](science/README.md), [claim ledger](science/CLAIMS.md) and [review gates](science/REVIEW.md): separate expert-facing evidence and reproducibility record.
+
+The records share session IDs (IF-000 onward); the science ledger is authoritative for scientific claim status. Learning and methodology are valuable outputs even if the biological hypothesis fails. No claim of educational effectiveness or method novelty is made. Public records contain only public-safe research summaries; personal reflections remain private unless explicitly approved for publication.
