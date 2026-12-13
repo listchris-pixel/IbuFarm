@@ -20,3 +20,10 @@ Prior conversational suggestions about cyanobacteria and pharmaceutical biosynth
 
 ## Source-entry template
 ID; title; authors; year; DOI/URL; type; access date; exact claim and location; organism or system; scope; limitations; evidence label; verification status.
+
+## Research practice and AI disclosure
+These sources support the documentation method, not the biological hypothesis. Consulted 2026-12-13.
+- M001: Wilkinson et al. (2016), The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data 3, 160018. https://doi.org/10.1038/sdata.2016.18
+- M002: National Academies (2019), Reproducibility and Replicability in Science. https://www.nationalacademies.org/read/25303/chapter/4
+- M003: ICMJE, Use of AI by Authors. https://www.icmje.org/recommendations/browse/artificial-intelligence/ai-use-by-authors.html
+Educational and human–AI collaboration research remains a separate reading queue; no novelty or effectiveness claims have been assessed.
