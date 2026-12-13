@@ -11,3 +11,6 @@ Append dated entries. Preserve prior conclusions when revised; cross-link source
 **UNKNOWN:** Whether relevant demonstrations already exist, biochemical feasibility, resource costs, viability, export, product stability and environmental burden. A full literature search has not yet been conducted.
 **Decision (AI-proposed):** Begin with foundational chemistry and photosynthesis; preserve a public research-only GitHub record. Do not prematurely commit to a chassis, model or software stack.
 **Next:** Stage 1 molecule study, glossary, carbon accounting verification and reading notes.
+
+## 2026-12-13 — Documentation expansion (IF-000; entry 002)
+Human explicitly requested an educational approach, reusable framework for future questions and separate documentation suitable for scientific scrutiny. AI proposed three linked research tracks and created their initial documents. The scientific record uses evidence and verification status separately; no expert review has occurred. The learning record is descriptive and does not assert measured improvement. Consulted FAIR principles, National Academies reproducibility guidance and ICMJE AI disclosure guidance for the documentation framework (see science/README.md). First scientific learning session remains pending.
