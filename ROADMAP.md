@@ -1,6 +1,6 @@
 # IbuFarm research roadmap
 
-Version 0.1 | 2026-12-13
+Version 0.2 | 2026-12-13
 
 These are flexible decision gates, not dates or commitments. Learning detours are welcome.
 
@@ -22,3 +22,6 @@ These are flexible decision gates, not dates or commitments. Learning detours ar
 
 ## Deferred decisions
 Host selection, actual biochemical route, product export, achievable yield, system architecture and whether any dedicated software is worthwhile. No wet-lab or environmental deployment plan. No deadlines, hosting, databases, or recurring maintenance needed yet.
+
+## Parallel outputs at every stage (v0.2)
+Education: concept notes, learner questions and optional understanding checks. Science: claims, source verification, methods, results and limitations. AI methodology: decisions, AI roles, errors, verification and transferable lessons. Link all three by session ID. Stage 6 may result in separate feasibility and methodology reports; the latter is a descriptive case study unless a separate appropriate evaluation is designed. Expert review is a gate before claiming scientific validation, not a condition for enjoying the project.
